@@ -1,1 +1,30 @@
-をご紹介させていただきます。本日はモノリスからマイクロサービスでマイクロサービスサッチャー第 2版の著者であられます。サブニューマス様にご登壇をいただき、モーダーマイズの現実と選択マイクロサービスが最適化。モノマシンシスマイとしてご意をいただきます。それではサーマン様お迎えしたいと思いますので、皆様大きな拍手でお答えくださいとサイトchenelis and weディtion you conesingp to Wervs difrence to other tipes of Seビs wason isn But incro Savessモースト ipotans ID So i is ixample her, I wan tohangeit yo lis cogorl tenistes belar the the its on tandch Mesoto Thisighy on thed lon pople dos Not Tesersoonhn This is a Monetisest your boin Thi isorシューters weowaveベリーエスペ This is to beoid Too simple simperikso disosh don'te t be big swich Itotikeelone Soone wheun the world And even thes I stilletos o emal woring mend scarist theato focang one activityonerocing on tome Changigorin io Sos on thining inans ou comessshoughe live onll the peoplesingstems needlboguto Where going Aos com itそこcionブーズクスカイのです easy ifr thesound This issy to work to do trinig Easy thnsos isotoo Youna loo Thyn So Becusまあe exoncale of Styple timess pas tniros otets we thiniting tru ogizatian onouave tharation Yotan Proting change The ocoms wevingas shold be Bungertendingis Go beleke plan So weed to as alk taxs as the beteters on the stand the thatl busines nesecuel th busnes We cam oliminaly the cost of oinshanging oonin, So The Woldsn't sto The busns mothange ther mindscuse still watachs Whenargoneen everyhis cos before We cotney is depintction Reay runing it Whenases res a lol chan So ho times and we do bo my changee lofe stofsapnel onndloy wish younerd So it'tage Th Pas inoman if youoigindeiseyhingrc ign Pays greatinatinitsot greatein poetnotionathith you aectaly grationas aostn tresieinghs a loud to gro mchalクイッkingh o Sepation an is cory seving inond cold So Sthin wloxcoud ant un io ch ind time you doryndorltorele youreetnazサービスドゥoing thank Infacting bystonsfoomethingoo Thecondestion yoos is English isife wat th point Whaton Letes go pris potin pois Chices Norios comoses to theolores Thong iso iseplon o mysis Wea reltin Sti Seringoos is abotu Bywayas wids ren weoing is wing Thangesurs Wes one on大きなくだ
+🧠 講演内容（要旨・意味の再構成）
+
+マイクロサービスが他のサービス形態と大きく異なる点は、
+「なぜそのアーキテクチャが必要なのか」
+という明確な理由が存在することです。
+
+例えば、小さな変更や改善を素早く行いたい場合、
+モノリシックな構造では大規模な変更になりがちです。
+しかしマイクロサービスなら、特定の機能だけに集中して変更し、リリースできます。
+
+こうした「集中」「分割」「迅速な変更対応」という思想が、
+マイクロサービスの中心にあります。
+
+⸻
+
+⚙️ なぜモノリスではダメなのか？
+	•	モノリスは一部だけを変えたいのに多くを巻き込んでしまう
+	•	組織や人が増えるほど
+1つの大きなコードベースでは管理・理解が困難になる
+	•	「小さな改善」でさえ大きなリスクやコストを伴う
+
+結果として、変更が遅くなり、ビジネスのスピードに合わなくなるのです。
+
+⸻
+
+🔁 マイクロサービスによって可能になること
+	•	特定の領域に集中的にリソースを投下できる
+	•	小さな変更を安全かつ高速にリリースできる
+	•	組織の役割・責任とシステムの構造を一致させられる
+	•	ビジネスの変化に柔軟に追従可能
